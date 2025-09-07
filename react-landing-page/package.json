@@ -1,0 +1,33 @@
+{
+  "name": "react-landing-page",
+  "version": "1.0.0",
+  "description": "A simple landing page built with React.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [
+    "react",
+    "landing",
+    "page"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-scripts": "4.0.3"
+  },
+  "devDependencies": {},
+  "homepage": ".",
+  "bugs": {
+    "url": "https://github.com/yourusername/react-landing-page/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/react-landing-page.git"
+  }
+}
